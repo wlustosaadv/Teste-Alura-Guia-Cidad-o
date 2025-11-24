@@ -1,0 +1,293 @@
+{
+  "servicos": [
+    {
+      "Nome": "Corpo de Bombeiros Militar",
+      "Tipo": "Segurança ",
+      "Serviços": "Atendimento emergencial em incêndios, resgate de vítimas e salvamentos em ambientes terrestres e aquáticos; atendimento técnico em ocorrências com materiais perigosos; prevenção e orientação sobre segurança contra incêndio.",
+      "Como pode te ajudar": "Atua em incêndios, acidentes com vítimas, resgates urbanos e rurais e situações de risco coletivo; presta orientação e coordena salvamento em sinistros.",
+      "Telefone": "193 - Número de Urgência",
+      "Whatsapp": "(86) 99417-3830.",
+      "Endereço": "",
+      "Localização/mapa": "null",
+      "Área de atuação": "Toda a cidade e municípios adjacentes conforme despacho operacional",
+      "Horário de atendimento": "24 horas",
+      "Site oficial": "",
+      "Palavras chave": [
+        "incêndio", "resgate", "salvamento", "vítimas", "acidente", "salva-vidas", "combate a fogo",
+        "prevenção", "segurança pública", "materiais perigosos", "acidente de trânsito", "socorro",
+        "resgate aquático", "emergência", "telefone de urgência"
+      ]
+    },
+    {
+      "Nome": "Polícia Militar",
+      "Tipo": "Segurança ",
+      "Serviços": "Patrulhamento ostensivo, atendimento de ocorrências policiais, atendimento de emergência, operações de ordem pública, recebimento de denúncias anônimas e apoio em situações de risco.",
+      "Como pode te ajudar": "Atende ocorrências de roubo, furto, agressões, conflitos, ações preventivas e repressivas; pode ser acionada para garantir a segurança imediata.",
+      "Telefone": "190 -  Número de Urgência",
+      "Whatsapp": "null",
+      "Endereço": "",
+      "Localização/mapa": "null",
+      "Área de atuação": "Toda a cidade",
+      "Horário de atendimento": "24 horas",
+      "Site oficial": "",
+      "Palavras chave": [
+        "polícia", "patrulha", "emergência", "denúncia", "roubo", "furto", "agressão", "segurança pública",
+        "ordem pública", "socorro policial", "violência", "prisão em flagrante", "apoio policial",
+        "denúncia anônima", "atendimento 24h", "ladrão", "roubo", "assalto", "furto", "conflito"
+      ]
+    },
+    {
+      "Nome": "Batalhão de Polícia Ambiental (BPA) / Polícia Militar",
+      "Tipo": "Segurança ",
+      "Serviços": "Captura e resgate de animais silvestres; controle de pragas que representem risco à saúde pública; atendimento a incidentes com animais domésticos e silvestres; fiscalização ambiental e orientações sobre fauna.",
+      "Como pode te ajudar": "Ao ligar, solicite especificamente o Batalhão de Polícia Ambiental para resgate de animais, controle de pragas e situações que envolvam fauna em risco ou agressiva.",
+      "Telefone": "190 -  Número de Emergência",
+      "Whatsapp": "null",
+      "Endereço": "null",
+      "Localização/mapa": "null",
+      "Área de atuação": "Todo o município",
+      "Horário de atendimento": "24 horas",
+      "Site oficial": "https://www.pm.pi.gov.br/bpa.php",
+      "Palavras chave": [
+        "polícia ambiental", "resgate de animais", "animais silvestres", "controle de pragas", "fauna",
+        "salvamento animal", "denúncia ambiental", "risco à saúde", "animais perigosos", "mordida",
+        "apoio veterinário", "ações ambientais", "fiscalização", "BPA", "emergência ambiental"
+      ]
+    },
+    {
+      "Nome": "Guarda Civil Municipal",
+      "Tipo": "Segurança ",
+      "Serviços": "Patrulhamento comunitário e ostensivo; proteção do patrimônio público (escolas, praças, prédios municipais); atendimento e encaminhamento em ocorrências urbanas; apoio em ações de ordem municipal e prevenção de crimes.",
+      "Como pode te ajudar": "Zela pelo patrimônio público e segurança local, realizando patrulhamento preventivo, atendimento a ocorrências de menor potencial ofensivo e suporte à população em emergências urbanas.",
+      "Telefone": "Atendimento de emergência: O telefone 153 está disponível para denúncias e emergências, a qualquer momento.",
+      "Whatsapp": "(86) 99480-4353",
+      "Endereço": "R. São Pedro, 1901 - Centro (Sul), Teresina - PI, 64001-260",
+      "Localização/mapa": "null",
+      "Área de atuação": "Todo o município",
+      "Horário de atendimento": "24 horas",
+      "Site oficial": "https://pmt.pi.gov.br/tag/guarda-municipal/",
+      "Palavras chave": [
+        "guarda municipal", "patrulhamento", "patrimônio público", "denúncia", "segurança urbana", "proteção",
+        "prevenção", "apoio comunitário", "escolas", "praças", "ordem pública", "serviço municipal",
+        "atenção 24h", "sinalização", "patrimônio", "ladrão", "roubo", "assalto", "furto", "conflito"
+      ]
+    },
+    {
+      "Nome": "DELEGACIA ESPECIALIZADA NO ATENDIMENTO À MULHER DE TERESINA - DEAM",
+      "Tipo": "Segurança ",
+      "Serviços": "Atendimento especializado a vítimas de violência doméstica e familiar (Lei Maria da Penha); investigação de crimes contra a dignidade sexual; medidas protetivas; orientação jurídica e acolhimento às vítimas.",
+      "Como pode te ajudar": "Apoio na apuração de denúncias de violência contra a mulher, solicitação de medidas protetivas, registro de ocorrência especializada e encaminhamentos para rede de apoio psicossocial e jurídica.",
+      "Telefone": "Ligue 190 para emergencia e faça a solicitação de atendimento direionada pra mulher",
+      "Whatsapp": "null",
+      "Endereço": "Endereço: R. Coelho Rodrigues, 760 - Centro (Sul), Teresina - PI, 64000-080",
+      "Localização/mapa": "https://share.google/pWt5pfgBfliC9WLgf",
+      "Área de atuação": "Toda a cidade",
+      "Horário de atendimento": "24 horas nos canais de atendimento",
+      "Site oficial": "https://www.mppi.mp.br/internet/nupevid/delegacias-especializadas/",
+      "Palavras chave": [
+        "DEAM", "violência doméstica", "Lei Maria da Penha", "feminicídio", "denúncia",
+        "medida protetiva", "acolhimento", "atendimento especializado", "apoio jurídico", "agressão",
+        "abuso sexual", "proteção à mulher", "investigação", "encaminhamento social", "serviço 24h", "ladrão", "roubo", "assalto", "furto", "conflito", "mulher"
+      ]
+    },
+    {
+      "Nome": "Aeroporto Senador Petrônio Portella",
+      "Tipo": "Transporte e Mobilidade ",
+      "Serviços": "Operação de voos comerciais; informações e venda de passagens; estacionamento rotativo e mensal; orientação a passageiros sobre transporte e turismo; serviços de apoio aeroportuário.",
+      "Como pode te ajudar": "Compra de passagens, informações sobre voos, estacionamento e orientações ao viajante; atendimento a necessidades de transporte e conexão.",
+      "Telefone": "(86) 3133-6270",
+      "Whatsapp": "null",
+      "Endereço": "Av. Centenário - Aeroporto, Teresina - PI, 64006-012",
+      "Localização/mapa": "https://maps.app.goo.gl/rvjQxb6NV8MSZmhh7",
+      "Área de atuação": "Serviços aeroportuários regionais e atendimento a passageiros na área do aeroporto",
+      "Horário de atendimento": "24 Horas",
+      "Site oficial": "https://aeroportos.motiva.com.br/teresina-pi/",
+      "Palavras chave": [
+        "aeroporto", "voos", "passagens", "embarque", "desembarque", "estacionamento", "transporte",
+        "turismo", "informações ao passageiro", "bagagem", "infraestrutura aeroportuária", "conexões",
+        "atendimento 24h", "serviço ao viajante", "check-in"
+      ]
+    },
+    {
+      "Nome": "Rodoviária de Teresina",
+      "Tipo": "Transporte e Mobilidade ",
+      "Serviços": "Emissão de bilhetes e embarque/desembarque de ônibus interestaduais e municipais; informações sobre horários e itinerários; serviços de apoio ao passageiro.",
+      "Como pode te ajudar": "Compra de passagens rodoviárias, informações de horários, embarque/chegada e orientações para deslocamento intermunicipal e interestadual.",
+      "Telefone": "(86) 3218-6146",
+      "Whatsapp": "null",
+      "Endereço": "nº 2620 Bairro 760, Av. Pres. Getúlio Vargas - Catarina,",
+      "Localização/mapa": "null",
+      "Área de atuação": "Atendimento a linhas municipais, intermunicipais e interestaduais",
+      "Horário de atendimento": "24 Horas",
+      "Site oficial": "https://onibuz.com/rodoviaria-de-teresina/",
+      "Palavras chave": [
+        "rodoviária", "ônibus", "passagens", "embarque", "desembarque", "horários", "itinerários",
+        "viagem", "transporte coletivo", "serviço ao passageiro", "terminal rodoviário",
+        "linha interestadual", "bilheteria", "conexões", "atendimento 24h"
+      ]
+    },
+    {
+      "Nome": "STRANS Superintendência Municipal de Transportes e Trânsito (Polícia de Trânsito), telefone principa",
+      "Tipo": "Transporte e Mobilidade ; Segurança ",
+      "Serviços": "Gerenciamento do trânsito urbano; reparo e manutenção de semáforos; interdição de vias por obras; atendimento técnico em buracos e irregularidades; perícias e vistorias em acidentes de trânsito; sinalização e educação no trânsito.",
+      "Como pode te ajudar": "Acionamento para perícia em acidentes de trânsito, solicitação de reparo de semáforos, remoção de obstáculos e serviços de ordenamento viário e segurança no tráfego.",
+      "Telefone": "Ligue 118 para emergências e  (86) 3122-7617 ",
+      "Whatsapp": "null",
+      "Endereço": "Av. Pedro Freitas, 1252 - Vermelha, Teresina - PI, 64019-368",
+      "Localização/mapa": "null",
+      "Área de atuação": "Toda a cidade",
+      "Horário de atendimento": "24 horas",
+      "Site oficial": "https://strans.pmt.pi.gov.br/",
+      "Palavras chave": [
+        "trânsito", "STRANS", "semáforos", "perícia de trânsito", "acidente", "sinalização",
+        "ordenação viária", "buracos", "manutenção de vias", "remediação", "controle de tráfego",
+        "educação no trânsito", "remoção de veículos", "atendimento 24h", "denúncia de trânsito"
+      ]
+    },
+    {
+      "Nome": "Águas de Teresina - Distribuidora e águas da cidade",
+      "Tipo": "Serviços Essenciais",
+      "Serviços": "Abastecimento de água potável; coleta e tratamento de esgoto; atendimento a vazamentos, falta de água, solicitações de religação e manutenção de rede; atendimento a emergências de saneamento.",
+      "Como pode te ajudar": "Registro de faltas de abastecimento, vazamentos, pedido de religação, denúncias de fraudes e atendimento a emergências relacionadas ao abastecimento e saneamento básico.",
+      "Telefone": "0800 223 2000",
+      "Whatsapp": "86 98124-3199",
+      "Endereço": "",
+      "Localização/mapa": "null",
+      "Área de atuação": "Toda a cidade (sistema de abastecimento municipal)",
+      "Horário de atendimento": "24 horas nos canais de ligação",
+      "Site oficial": "https://www.aguasdeteresina.com.br/",
+      "Palavras chave": [
+        "água", "abastecimento", "saneamento", "esgoto", "vazamento", "religação", "denúncia",
+        "serviço essencial", "emergência hidráulica", "qualidade da água", "manutenção de rede",
+        "fragilidade de abastecimento", "atendimento 24h", "tarifa", "suporte ao usuário"
+      ]
+    },
+    {
+      "Nome": "Equatorial - Distribuidora de Energia elétrica",
+      "Tipo": "Serviços Essenciais",
+      "Serviços": "Distribuição de energia elétrica; religação e suspensão de fornecimento; atendimento a quedas de energia e manutenção da rede; serviços de instalação e orientação sobre energia solar e segurança elétrica.",
+      "Como pode te ajudar": "Atendimento a falta de energia, religação, reparo de postes e fiação, fiscalização de riscos por fiação exposta e solicitações de serviços emergenciais relacionados à rede elétrica.",
+      "Telefone": "(86) 3228-8000",
+      "Whatsapp": "(86) 3228-8200",
+      "Endereço": "R. João Cabral, 730 - Centro (Sul), Teresina - PI, 64001-030",
+      "Localização/mapa": "https://share.google/DRj604U67PD2Sxl21",
+      "Área de atuação": "Toda a cidade",
+      "Horário de atendimento": "24 horas nos canais de ligação",
+      "Site oficial": "https://pi.equatorialenergia.com.br/",
+      "Palavras chave": [
+        "energia", "distribuição", "falta de energia", "reparo de postes", "religação", "instalação elétrica",
+        "perigo de fiação", "manutenção de rede", "atendimento 24h", "chamada de emergência",
+        "corpo de campo", "segurança elétrica", "conta de luz", "energia solar", "denúncia de fraude"
+      ]
+    },
+    {
+      "Nome": "SAMU Serviço de Atendimento Móvel de Urgência de Teresina",
+      "Tipo": "Saúde Pública",
+      "Serviços": "Atendimento pré-hospitalar de urgência e emergência em domicílio, via pública, empresas e unidades de saúde; resposta a emergências clínicas, traumáticas, psiquiátricas e obstétricas; orientação telefônica de socorro.",
+      "Como pode te ajudar": "Presta orientação de socorro, despacha ambulâncias quando necessário e realiza atendimento pré-hospitalar emergencial em qualquer local da cidade.",
+      "Telefone": "192",
+      "Whatsapp": "null",
+      "Endereço": "R. Cel. Luís Ferraz, 3390 - Macaúba, Teresina - PI, 64016-055",
+      "Localização/mapa": "https://www.google.com/maps/place/Samu+Teresina+One+Nine+Two/@-5.116695,-42.7982291,17z/data=!3m1!4b1!4m6!3m5!1s0x78e3724543fe9ef:0xe306459f1fb76cd9!8m2!3d-5.116695!4d-42.7982291!16s%2Fg%2F1tg6krqb?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
+      "Área de atuação": "Toda a cidade",
+      "Horário de atendimento": "24h",
+      "Site oficial": "https://site.fms.pmt.pi.gov.br/samu-teresina",
+      "Palavras chave": [
+        "SAMU", "ambulância", "urgência", "emergência", "socorro", "pré-hospitalar",
+        "192", "atendimento móvel", "trauma", "suporte vital", "reanimação", "resposta rápida",
+        "despacho de ambulância", "serviço 24h", "orientação de socorro"
+      ]
+    },
+    {
+      "Nome": "Instituto de Doenças Tropicais Natan Portella",
+      "Tipo": "Saúde Pública ;",
+      "Serviços": "Prevenção, diagnóstico e tratamento de doenças tropicais e infectocontagiosas; atendimento a acidentes com animais peçonhentos; acompanhamento de pacientes com HIV, hepatites e outras ISTs; serviços de laboratório e atendimento especializado.",
+      "Como pode te ajudar": "Atende vítimas de envenenamento por animais peçonhentos, oferece diagnóstico e tratamento de doenças infecciosas e orientações sobre prevenção e controle de ISTs.",
+      "Telefone": "86988002350",
+      "Whatsapp": "null",
+      "Endereço": "Rua Governador Raimundo Artur de Vasconcelos, 151 - Centro (Sul), Teresina - PI, 64002-510",
+      "Localização/mapa": "google.com/maps/place/Instituto+De+Doenças+Tropicais+Natan+Portella/data=!4m2!3m1!1s0x0:0x30ddba12ce5af484?sa=X&ved=1t:2428&ictx=111",
+      "Área de atuação": "Toda a cidade",
+      "Horário de atendimento": "24h",
+      "Site oficial": "https://www.instagram.com/natanportella/?hl=en",
+      "Palavras chave": [
+        "doenças tropicais", "envenenamento", "animais peçonhentos", "serpentes", "escorpiões",
+        "aracnídeos", "IST", "HIV", "hepatite", "tratamento", "diagnóstico", "laboratório",
+        "prevenção", "atendimento 24h", "natan portella"
+      ]
+    },
+    {
+      "Nome": "Provida Teresina - Centro de assistência e saúde mental e psicológica de Urgência (Prevenção ao suicídio)",
+      "Tipo": "Saúde Pública;  Assistencia Social",
+      "Serviços": "Atendimento psicossocial e psiquiátrico emergencial para pessoas com ideação suicida; intervenção breve (psicoterapia de crise); triagem, acolhimento e encaminhamento para rede de atenção em saúde mental (CAPS, ambulatórios).",
+      "Como pode te ajudar": "Intervenção imediata para reduzir risco de suicídio, oferta de atendimento com psiquiatra e psicólogo, suporte a familiares e encaminhamentos para continuidade de cuidado.",
+      "Telefone": "(86) 99577-1567",
+      "Whatsapp": "+55 86 9577-1567",
+      "Endereço": "Rua Álvaro Mendes 1557, centro Sul, Teresina-PI",
+      "Localização/mapa": "https://www.google.com/maps/place/Provida/data=!4m2!3m1!1s0x0:0x6c79ec35dd9a4128?sa=X&ved=1t:2428&ictx=111",
+      "Área de atuação": "Cidade Toda",
+      "Horário de atendimento": "8h às 12h e 14h às 17h",
+      "Site oficial": "https://site.fms.pmt.pi.gov.br/provida",
+      "Palavras chave": [
+        "prevenção ao suicídio", "saúde mental", "Provida", "psiquiatria", "psicologia",
+        "acolhimento", "ideação suicida", "intervenção de crise", "encaminhamento",
+        "apoio familiar", "psicoterapia breve", "urgência psicológica", "atendimento especializado",
+        "CAPS", "serviço de referência"
+      ]
+    },
+    {
+      "Nome": "UFPI - Universidade Federal do Piauí",
+      "Tipo": "Educação e Emprego ",
+      "Serviços": "Oferece cursos de graduação e técnicos; biblioteca aberta ao público; espaços de estudo; eventos acadêmicos; programas extensionistas e orientação educacional.",
+      "Como pode te ajudar": "Informações sobre cursos, matrículas, pesquisa, acesso à biblioteca e espaços públicos da universidade; orientação sobre oportunidades acadêmicas e extensão.",
+      "Telefone": "(86) 3215-5513",
+      "Whatsapp": "null",
+      "Endereço": "Campus Universitário Ministro Petrônio Portella - Ininga, Teresina - PI, 64049-550",
+      "Localização/mapa": "https://share.google/3bwwRuEW09JL61Cut",
+      "Área de atuação": "Atuação acadêmica regional com serviços abertos à comunidade",
+      "Horário de atendimento": "de segunda a sexta das 08 as 18h",
+      "Site oficial": "https://ufpi.br/",
+      "Palavras chave": [
+        "universidade", "UFPI", "graduação", "cursos técnicos", "biblioteca", "extensão",
+        "pesquisa", "orientação acadêmica", "acesso público", "eventos", "oportunidades",
+        "inscrição", "educação superior", "campus", "serviço à comunidade"
+      ]
+    },
+    {
+      "Nome": "SINE Teresina - Sistema Nacional de Emprego",
+      "Tipo": "Educação e Emprego ",
+      "Serviços": "Intermediação de mão de obra; atendimento para solicitação de seguro-desemprego; orientação profissional e vocacional; cursos de qualificação e fomento ao empreendedorismo.",
+      "Como pode te ajudar": "Inscrição para vagas, intermediação entre empregadores e trabalhadores, orientações sobre seguro-desemprego, programas de qualificação e apoio ao empreendedor.",
+      "Telefone": "null",
+      "Whatsapp": "(86) 9 9409-7110",
+      "Endereço": "Av. Joaquim Ribeiro, 835 - Centro (Sul), Teresina - PI, 64018-570",
+      "Localização/mapa": "https://share.google/cHlvg8b3UiWoBHEnh",
+      "Área de atuação": "Todo município",
+      "Horário de atendimento": "Segunda á sexta das 08 ás 18horas",
+      "Site oficial": "https://www.pi.gov.br/category/sine/",
+      "Palavras chave": [
+        "SINE", "emprego", "vagas", "intermediação", "seguro-desemprego", "qualificação",
+        "orientação profissional", "inserção no trabalho", "curso profissional", "atendimento ao trabalhador",
+        "oportunidades", "registro profissional", "apoio ao desempregado", "serviço municipal", "atendimento"
+      ]
+    },
+    {
+      "Nome": "CAPS AD - Centro de Atenção Psicossocial Álcool e outras Drogas",
+      "Tipo": "Saúde Pública;  Assistencia Social",
+      "Serviços": "Atendimento multiprofissional para pessoas com problemas relacionados ao uso de álcool e outras drogas; acompanhamento por psiquiatra, psicólogo, assistente social, nutricionista e equipe multiprofissional; atividades terapêuticas e reinserção social.",
+      "Como pode te ajudar": "Oferece acolhimento, tratamento e encaminhamento para usuários com dependência química; acompanha pacientes por demanda espontânea ou encaminhamento, com foco em reinserção e reabilitação.",
+      "Telefone": "3198-3765",
+      "Whatsapp": "null",
+      "Endereço": "Rua Quintino Bocaiúva, n e 2978 -  Bairro Macaúba-Teresina/PI CEP 64016-060",
+      "Localização/mapa": "https://www.google.com/maps/place/Caps+Ad/@-5.1138041,-42.8012288,17z/data=!4m14!1m7!3m6!1s0x78e3724cab1a719:0xf2a5f4cdf3426aff!2sCaps+Ad!8m2!3d-5.1138094!4d-42.7986539!16s%2Fg%2F11c4bhjkrk!3m5!1s0x78e3724cab1a719:0xf2a5f4cdf3426aff!8m2!3d-5.1138094!4d-42.7986539!16s%2Fg%2F11c4bhjkrk?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D",
+      "Área de atuação": "Cidade toda",
+      "Horário de atendimento": "segunda a sexta – feira nos turnos manhã e tarde",
+      "Site oficial": "https://site.fms.pmt.pi.gov.br/rede-de-saude-mental-caps",
+      "Palavras chave": [
+        "CAPS AD", "álcool", "drogas", "dependência química", "acolhimento", "tratamento",
+        "psiquiatria", "psicologia", "assistência social", "reabilitação", "encaminhamento",
+        "serviço comunitário", "acolhimento 24h (conforme escala)", "equipe multiprofissional", "prevenção"
+      ]
+    }
+  ]
+}

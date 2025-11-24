@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GUIA DO CIDADÃO TERESINENSE</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .site-header h1 {
+      font-size: 2rem; /* Você pode ajustar este valor */
+    }
+    .site-footer small {
+      font-size: 0.9rem; /* Aumenta o tamanho da fonte para melhor legibilidade */
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="flag-placeholder">
+        <!-- Substitua pelo arquivo da bandeira da cidade -->
+        <img id="state-flag" src="images\bandeira-teresina.png" alt="Bandeira da Cidade" />
+      </div>
+      <h1>GUIA DO CIDADÃO TERESINENSE</h1>
+    </div>
+
+    <div class="top-actions">
+      <label for="searchInput" class="sr-only">Escreva seu problema/situação/dúvida</label>
+      <input id="searchInput" type="search" placeholder="Escreva seu problema/situação/dúvida" />
+      <button id="searchBtn" class="btn">Pesquisar</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="filters" aria-label="Filtros por tipo">
+        <button class="filter-btn" data-type="all" aria-pressed="true">Todos</button>
+        <button class="filter-btn" data-type="Educação e Emprego">Educação e Emprego</button>
+        <button class="filter-btn" data-type="Transporte e Mobilidade">Transporte e Mobilidade</button>
+        <button class="filter-btn" data-type="Serviços Essenciais">Serviços Essenciais</button>
+        <button class="filter-btn" data-type="Justiça e Cidadania">Justiça e Cidadania</button>
+        <button class="filter-btn" data-type="Assistencia Social">Assistencia Social</button>
+        <button class="filter-btn" data-type="Segurança">Segurança</button>
+        <button class="filter-btn" data-type="Saúde Pública">Saúde Pública</button>
+      </div>
+    </section>
+
+    <section class="instruction-image" >
+      <!-- Espaço para imagem explicativa (adicione imagem posteriormente) -->
+      <img src="images\instrucoes_semfundo.png"
+     alt="Instruções para uso do guia do cidadão teresinense"
+     style="width: 100%; height: auto;" />                   
+    </section>
+
+    <section class="ai-result">
+      <p id="assistantMessage" class="assistant-message"></p>
+    </section>
+
+    <section id="results" class="results" aria-live="polite">
+      <!-- Resultados aparecerão aqui -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small> Encontrou alguma informação desatualizada? Entre em contato pelo e-mail: guiadocidadaoteresinense@exemplo.com.br ou nos avise pelo WhatsApp: (86) 99898-9898.
+      .</small>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
